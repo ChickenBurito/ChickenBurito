@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi there 👋  
+👋 I’m **Ilya**  
 
-<!--
-**ChickenBurito/ChickenBurito** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build products that connect systems, data, and people.  
+From backend APIs to full-stack apps and AI-powered assistants, I design architecture that is both scalable and human-centred.  
 
-Here are some ideas to get you started:
+My focus is always the same: clarity, automation, and turning complex ideas into working products.  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### ⚙️ What I Work With
+**Backend:** Python (FastAPI), SQL, Postgres, Redis  
+**Frontend:** JavaScript (React, Next.js), Node.js  
+**Architecture & Systems:** API design, microservices, multi-tenant SaaS, DevOps (AWS, Vercel)  
+**AI / ML:** LLM integration, RAG pipelines, vector search, prompt orchestration  
+**Product Management:** discovery → delivery, PRDs, analytics, user journeys, growth loops  
+
+---
+
+### 🚀 What I Build
+🧠 **KarmaCX** – AI-powered customer-care platform built on a “per-resolution” model.  
+🎨 **MuseAffinity** – AI-driven discovery platform for aesthetic content creators.  
+
+I design, code, and iterate end-to-end — from concept and system design to the final production deployment.
+
+---
+
+### 📖 Writings
+I share notes about AI systems, automation, and product strategy — not as guides, but as experiments worth documenting.  
+*(Medium & LinkedIn posts coming soon.)*
+
+---
+
+### 🧭 Principles
+- Build products that can stand without their creators.  
+- Automate what’s repeatable; design what’s meaningful.  
+- Prefer clarity over cleverness.  
+- Ship fast, measure honestly, improve relentlessly.  
+
+💡 *“Technology is only useful when it disappears into the experience.”*
