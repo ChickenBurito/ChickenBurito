@@ -17,7 +17,10 @@ My focus is always the same: clarity, automation, and turning complex ideas into
 
 ---
 
-### 🚀 What I Build
+###  Products I Contributed to
+🚕 **Gett** - The Urban Transport Tech Pioneer [Check it out](https://www.gett.com) 
+
+### 🚀 Projects I Build
 🧠 **KarmaCX** – AI-powered customer-care platform built on a “per-resolution” model.  
 🎨 **MuseAffinity** – AI-driven discovery platform for aesthetic content creators.  
 
@@ -27,7 +30,6 @@ I design, code, and iterate end-to-end — from concept and system design to the
 
 ### 📖 Writings
 I share notes about AI systems, automation, and product strategy — not as guides, but as experiments worth documenting.  
-*(Medium & LinkedIn posts coming soon.)*
 
 ---
 
