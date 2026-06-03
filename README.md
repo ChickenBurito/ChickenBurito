@@ -22,6 +22,7 @@ My focus is always the same: clarity, automation, and turning complex ideas into
 
 ### 🚀 Projects I Build
 🚕 **Axlway** – AI operations team for freight brokers and 3PLs
+
 🧠 **KarmaCX** – AI-powered customer-care platform   
 🎨 **MuseAffinity** – AI-driven discovery platform for aesthetic content creators  
 
